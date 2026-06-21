@@ -1,0 +1,117 @@
+================================================================================
+
+🧑 User: Search flights from Delhi to Mumbai on 2026-06-25
+
+🤖 Agent iteration 1
+🔧 Tool Call: search_flights
+🔎 Reason: The agent is invoking a tool to fulfill the request.
+   Parameters: {"date": "2026-06-25", "destination": "Mumbai", "origin": "Delhi"}
+📋 Result from search_flights: {"results": [{"flight_number": "AI-101", "airline": "Air India", "departure": "06:00", "arrival": "08:15", "price": 3500, "duration": "2h 15m"}, {"flight_number": "6E-202", "airline": "IndiGo", "departure": "14:30", "arrival": "16:45", "price": 2800, "duration": "2h 15m"}, {"flight_number": "SG-305", "airline": "SpiceJet", "departure": "09:00", "arrival": "11:15", "price": 3100, "duration": "2h 15m"}, {"flight_number": "UK-888", "airline": "Vistara", "departure": "20:00", "arrival": "22:15", "price": 4200, "duration": "2h 15m"}]}
+
+🤖 Agent iteration 2
+🤖 Agent: Here are the search results for flights from Delhi to Mumbai on 2026-06-25:
+
+1. Air India AI-101: Departure 06:00, Arrival 08:15, Price ₹3500, Duration 2h 15m
+2. IndiGo 6E-202: Departure 14:30, Arrival 16:45, Price ₹2800, Duration 2h 15m
+3. SpiceJet SG-305: Departure 09:00, Arrival 11:15, Price ₹3100, Duration 2h 15m
+4. Vistara UK-888: Departure 20:00, Arrival 22:15, Price ₹4200, Duration 2h 15m
+
+Which flight would you like to choose? Please let me know and I'll help with further steps.
+
+✅ Final response:
+Here are the search results for flights from Delhi to Mumbai on 2026-06-25:
+
+1. Air India AI-101: Departure 06:00, Arrival 08:15, Price ₹3500, Duration 2h 15m
+2. IndiGo 6E-202: Departure 14:30, Arrival 16:45, Price ₹2800, Duration 2h 15m
+3. SpiceJet SG-305: Departure 09:00, Arrival 11:15, Price ₹3100, Duration 2h 15m
+4. Vistara UK-888: Departure 20:00, Arrival 22:15, Price ₹4200, Duration 2h 15m
+
+Which flight would you like to choose? Please let me know and I'll help with further steps.
+
+================================================================================
+
+🧑 User: Book the cheapest flight from Delhi to Mumbai on June 25 for 2 passengers. Name: Amit Kumar
+
+🤖 Agent iteration 1
+🔧 Tool Call: search_flights
+🔎 Reason: The agent is invoking a tool to fulfill the request.
+   Parameters: {"date": "2024-06-25", "destination": "Mumbai", "origin": "Delhi"}
+📋 Result from search_flights: {"results": [{"flight_number": "AI-101", "airline": "Air India", "departure": "06:00", "arrival": "08:15", "price": 3500, "duration": "2h 15m"}, {"flight_number": "6E-202", "airline": "IndiGo", "departure": "14:30", "arrival": "16:45", "price": 2800, "duration": "2h 15m"}, {"flight_number": "SG-305", "airline": "SpiceJet", "departure": "09:00", "arrival": "11:15", "price": 3100, "duration": "2h 15m"}, {"flight_number": "UK-888", "airline": "Vistara", "departure": "20:00", "arrival": "22:15", "price": 4200, "duration": "2h 15m"}]}
+
+🤖 Agent iteration 2
+🔧 Tool Call: check_availability
+🔎 Reason: The agent is invoking a tool to fulfill the request.
+   Parameters: {"date": "2024-06-25", "identifier": "6E-202", "passengers": 2, "type": "flight"}
+📋 Result from check_availability: {"available": true, "seats_left": 12}
+
+🤖 Agent iteration 3
+🔧 Tool Call: book_ticket
+🔎 Reason: The agent is invoking a tool to fulfill the request.
+   Parameters: {"class_type": "Economy", "date": "2024-06-25", "identifier": "6E-202", "passenger_name": "Amit Kumar", "passengers": 2, "type": "flight"}
+📋 Result from book_ticket: {"status": "confirmed", "pnr": "PNR-506415", "details": {"passenger_name": "Amit Kumar", "flight_number": "6E-202", "airline": "IndiGo", "departure": "14:30", "arrival": "16:45", "class": "Economy", "date": "2024-06-25"}, "total_amount": 5600}
+
+🤖 Agent iteration 4
+🤖 Agent: Your flight from Delhi to Mumbai on June 25 has been booked. The flight number is 6E-202, operated by IndiGo, departing at 14:30 and arriving at 16:45. The total amount paid is ₹5600. Your PNR number is PNR-506415.
+
+✅ Final response:
+Your flight from Delhi to Mumbai on June 25 has been booked. The flight number is 6E-202, operated by IndiGo, departing at 14:30 and arriving at 16:45. The total amount paid is ₹5600. Your PNR number is PNR-506415.
+
+================================================================================
+
+🧑 User: Find trains from Delhi to Jaipur tomorrow
+
+🤖 Agent iteration 1
+⚠️ Groq API request failed: Error code: 400 - {'error': {'message': "Failed to call a function. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '<function=search_trains={"origin": "Delhi", "destination": "Jaipur", "date": "tomorrow"}</function>'}}
+❌ The agent did not return a final response.
+
+================================================================================
+
+🧑 User: Search hotels in Goa for June 28 to July 1 for 2 guests
+
+🤖 Agent iteration 1
+🔧 Tool Call: search_hotels
+🔎 Reason: The agent is invoking a tool to fulfill the request.
+   Parameters: {"checkin_date": "2024-06-28", "checkout_date": "2024-07-01", "city": "Goa", "guests": 2}
+📋 Result from search_hotels: {"results": [{"hotel_name": "Taj Exotica", "rating": "5-star", "price_per_night": 15000, "amenities": ["Beach access", "Pool", "Fine dining"]}, {"hotel_name": "Novotel Goa", "rating": "4-star", "price_per_night": 6500, "amenities": ["Pool", "Gym", "Spa"]}, {"hotel_name": "FabHotel", "rating": "3-star", "price_per_night": 1800, "amenities": ["Wifi", "Breakfast", "Clean rooms"]}], "checkin_date": "2024-06-28", "checkout_date": "2024-07-01", "guests": 2}
+
+🤖 Agent iteration 2
+🤖 Agent: Here are some hotel options in Goa for June 28 to July 1 for 2 guests:
+
+1. Taj Exotica (5-star) - ₹15,000 per night
+2. Novotel Goa (4-star) - ₹6,500 per night
+3. FabHotel (3-star) - ₹1,800 per night
+
+Which one would you like to book?
+
+✅ Final response:
+Here are some hotel options in Goa for June 28 to July 1 for 2 guests:
+
+1. Taj Exotica (5-star) - ₹15,000 per night
+2. Novotel Goa (4-star) - ₹6,500 per night
+3. FabHotel (3-star) - ₹1,800 per night
+
+Which one would you like to book?
+
+================================================================================
+
+🧑 User: I want to plan a trip: fly Delhi to Goa on June 28, stay 3 nights at a budget hotel, book everything. Name: Pavan
+
+🤖 Agent iteration 1
+⚠️ Groq API request failed: Error code: 400 - {'error': {'message': 'tool call validation failed: attempted to call tool \'search_flights{"origin": "Delhi", "destination": "Goa", "date": "2024-06-28"}\' which was not in request.tools', 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '<function=search_flights{"origin": "Delhi", "destination": "Goa", "date": "2024-06-28"}></function>\n'}}
+❌ The agent did not return a final response.
+
+================================================================================
+
+🧑 User: Cancel my booking PNR-123456
+
+🤖 Agent iteration 1
+🔧 Tool Call: cancel_booking
+🔎 Reason: The agent is invoking a tool to fulfill the request.
+   Parameters: {"pnr": "PNR-123456"}
+📋 Result from cancel_booking: {"status": "cancelled", "refund_amount": 4445, "refund_message": "Refund of ₹4445 will be credited in 5-7 business days."}
+
+🤖 Agent iteration 2
+🤖 Agent: Your booking PNR-123456 has been cancelled. You will receive a refund of ₹4445, which will be credited to your account in 5-7 business days.
+
+✅ Final response:
+Your booking PNR-123456 has been cancelled. You will receive a refund of ₹4445, which will be credited to your account in 5-7 business days.
